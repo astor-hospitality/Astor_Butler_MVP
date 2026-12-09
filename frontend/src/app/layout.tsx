@@ -4,6 +4,7 @@ import { preload } from "react-dom";
 import { logoSpin, media } from "@content/media";
 import { site, siteUrl } from "@content/site";
 import { Clio } from "@/components/assistant/Clio";
+import { MadeBy } from "@/components/MadeBy";
 import { Nav } from "@/components/Nav";
 import { ShootChip } from "@/components/ShootChip";
 import { Cursor } from "@/components/motion/Cursor";
@@ -77,6 +78,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <ShootChip />
         <Clio t={t.clio} links={t.final.links} avatar={{ red: media.clio.src, plain: media.clioPlain.src }} />
         <SmoothScroll />
+        <MadeBy />
       </body>
     </html>
   );
