@@ -1,3 +1,4 @@
+import { MadeBy } from "../MadeBy";
 import Link from "next/link";
 import { policyHref, type SiteContent } from "@content/site";
 import type { Theme } from "@content/types";
@@ -50,6 +51,7 @@ export function Footer({ t, theme = "red" }: { t: SiteContent; theme?: Theme }) 
           </a>
         ) : null}
       </p>
+      <MadeBy />
     </Screen>
   );
 }
